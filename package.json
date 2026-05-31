@@ -1,0 +1,16 @@
+{
+  "name": "kt4-abstract-factory",
+  "version": "1.0.0",
+  "description": "КТ4 — генерация случайных юнитов через паттерн Abstract Factory",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.0.0"
+  }
+}
